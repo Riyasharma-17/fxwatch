@@ -1,3 +1,4 @@
+# defines the structure of the information to understand
 from datetime import date, datetime, timezone
 from pydantic import BaseModel, Field
 
